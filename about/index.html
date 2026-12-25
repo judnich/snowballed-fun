@@ -3,54 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How to play Snowballed: Santa’s Day Off</title>
-  <meta name="description" content="Find your sleigh, track a snowman invasion and rally the elves. A quick guide to Snowballed controls, browser support and saved games.">
+  <title>About Snowballed: Santa’s Day Off</title>
+  <meta name="description" content="Snowballed: Santa’s Day Off was made by John Judnich.">
   <link rel="canonical" href="https://snowballed.fun/about/">
   <link rel="icon" href="../favicon.png">
   <meta name="theme-color" content="#061b29">
-  <meta property="og:title" content="How to play Snowballed: Santa’s Day Off">
+  <meta property="og:title" content="About Snowballed: Santa’s Day Off">
   <meta property="og:image" content="https://snowballed.fun/share.jpg">
   <meta property="og:url" content="https://snowballed.fun/about/">
   <meta property="og:type" content="website">
   <style>
-    @font-face{font-family:Jost;src:url(../jet/jost-500.ttf);font-display:swap}
-    body{background:linear-gradient(#061b29,#0c2b38 40%,#061b29);color:#fff7e7;margin:auto;max-width:42rem;padding:0 5% 3rem;font:1.1rem/1.55 system-ui,sans-serif}
-    img{width:100%;height:auto;border-radius:0 0 1rem 1rem}
-    h1,h2,.play{color:#ffdf9c;font:1.6rem/1.2 Jost,sans-serif;margin:1.4em 0 .45em}
-    h1{font-size:2rem;margin-top:0}
-    a{color:#ffdf9c;text-underline-offset:.2em}
-    .play{display:block;text-align:center;background:#ffe3a1;color:#132531;border-radius:2rem;padding:.65rem;text-decoration:none;font-size:1.25rem;margin:1rem 0 2rem}
-    dl{display:grid;grid-template-columns:auto 1fr;gap:.65rem 1rem}
-    dt{color:#ffdf9c}dd{margin:0}
-    footer{border-top:1px solid #ffffff40;margin-top:2rem;color:#bdd2df;font-size:.92rem}
-    @media(max-width:420px){dl{display:block}dt{margin-top:.7rem}}
+    @font-face { font-family: Jost; src: url(../jet/jost-500.ttf); font-display: swap }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      background: radial-gradient(ellipse at center, #124054, #061b29 75%);
+      color: #fff7e7;
+      text-align: center;
+      font: 1rem/1.5 Jost, sans-serif;
+    }
+    main { align-self: center; padding: 2rem 1rem }
+    h1 { margin: 0 0 2rem; font: inherit; font-size: 1.25rem }
+    h1::before { content: "❄︎"; display: block; color: #ffdf9c; font-size: 2rem; margin-bottom: 1rem }
+    a { color: #ffdf9c; text-underline-offset: .2em }
+    h1 a { display: block; font-size: clamp(2rem, 10vw, 3.5rem); text-decoration-thickness: 1px }
+    .back {
+      display: inline-block;
+      padding: .7rem 1.5rem;
+      border: 1px solid #ffdf9c99;
+      border-radius: 2rem;
+      color: #fff7e7;
+      text-decoration: none;
+    }
+    .back:hover, .back:focus-visible { background: #ffffff15 }
+    details { color: #bdd2df; font-size: .9rem; padding: 0 1rem 1rem }
+    summary { cursor: pointer; padding: .75rem }
   </style>
 </head>
 <body>
   <main>
-    <img src="../share.jpg" width="1200" height="630" alt="Snowballed: Santa’s Day Off">
-    <a class="play" href="../">Play Snowballed</a>
-    <h1>How to play</h1>
-    <p>Santa has the day off. The snowmen picked today to invade. In this free, open-world Christmas game you can rally a crew of elves, take to the skies in your sleigh or leave town to explore the mountains.</p>
-    <p>When a news alert appears, tap it or press <strong>G</strong> to track the action. Follow the marker or open Nearby Events to pick a different adventure. Bring a few elves along and they’ll throw snowballs from the sleigh.</p>
-    <h2>Keyboard and mouse</h2>
-    <dl>
-      <dt>WASD + mouse</dt><dd>Move and look around. Hold Shift to run.</dd>
-      <dt>E</dt><dd>Talk to an elf, board a vehicle or get out.</dd>
-      <dt>B</dt><dd>Call the sleigh while on foot.</dd>
-      <dt>Space / C</dt><dd>Climb or descend in flight.</dd>
-      <dt>Left click</dt><dd>Throw or fire. Right click cycles through snowballs, coal and gifts.</dd>
-      <dt>J / Esc</dt><dd>Open Nearby Events or pause the game.</dd>
-    </dl>
-    <p>On a touchscreen, drag on the left to move and on the right to look. With a controller, use the two sticks and press A or Cross to start.</p>
-    <h2>Browser support and saves</h2>
-    <p>Use a browser and device with WebGPU, hardware acceleration and JavaScript enabled. Stay online while playing so the game can load new scenery and sounds.</p>
-    <p>Play resumes your latest save when available. Saves stay in this browser on this device. Clearing site data or ending a private session can erase them.</p>
-    <footer>
-      <p>Created by <a href="https://judnich.github.io/">John Judnich</a>. The live game uses Cloudflare Web Analytics.</p>
-      <p>Terrain derived from swissALTI3D ©swisstopo.<br>
-      <a href="../radio/credits.txt">Music credits</a> · <a href="../jet/OFL.txt">Font license</a> · <a href="../licenses.txt">Software licenses</a></p>
-    </footer>
+    <h1>Made by <a href="https://judnich.github.io/">John Judnich</a></h1>
+    <a class="back" href="../">Back to game</a>
   </main>
+  <details>
+    <summary>Credits</summary>
+    <p>Terrain derived from swissALTI3D ©swisstopo.<br>The live game uses Cloudflare Web Analytics.</p>
+    <a href="../radio/credits.txt">Music credits</a> · <a href="../jet/OFL.txt">Font license</a> · <a href="../licenses.txt">Software licenses</a>
+  </details>
 </body>
 </html>
